@@ -1,4 +1,3 @@
-## Plataformas Online con Git
 Las plataformas en línea que utilizan Git son servicios web que proporcionan alojamiento para repositorios de código Git y facilitan la colaboración y el control de versiones en proyectos de software. Aquí tienes una breve explicación de algunas de las plataformas más populares:
 
 1. [**GitHub:**](https://github.com/)
