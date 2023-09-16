@@ -3,7 +3,7 @@
 Sistema de **control de versiones distribuido**. Permite rastrear los cambios en los archivos de tu proyecto a lo largo del tiempo, lo que facilita la colaboración y el mantenimiento del código.
 
 ## Instalación: 
-Primero, asegúrate de tener Git instalado en tu sistema. Puedes descargarlo desde el sitio web oficial de Git (https://git-scm.com/downloads) e instalarlo siguiendo las instrucciones de tu sistema operativo.
+Primero, asegúrate de tener Git instalado en tu sistema. Puedes descargarlo desde el [sitio web oficial de Git](https://git-scm.com/downloads) e instalarlo siguiendo las instrucciones de tu sistema operativo.
 
 ## Configuración inicial:
 Después de la instalación:
@@ -17,10 +17,10 @@ git config --global user.name "Tu Nombre"
 git config --global user.email "tu@email.com"
 ```
 
-Para conocer más no olvides googlear o revisar por
-```
-git --help
-```
+> Para conocer más no olvides googlear o revisar por
+> ```
+> git --help
+> ```
 
 # Plataformas Online que usan Git
 Las plataformas en línea que utilizan Git son servicios web que proporcionan alojamiento para repositorios de código Git y facilitan la colaboración y el control de versiones en proyectos de software. Aquí tienes una breve explicación de algunas de las plataformas más populares:
