@@ -1,1 +1,5 @@
-Welcome to the frontend-20232-f03-workshop wiki!
+# ¡Bienvenidos Noders!
+
+Este es su espacio para consultar conceptos para convertirse en desarrolladores en el mundo IT.
+
+Nota: Exploren por 
